@@ -1,0 +1,179 @@
+.movie-home {
+  min-height: 100%;
+  padding: 18px 18px 0;
+  background: #0f0f0f;
+  color: #fff;
+  font-family: Arial, sans-serif;
+}
+
+.welcome-text {
+  margin: 0 0 16px;
+  color: #fff;
+  font-size: 22px;
+  font-weight: 800;
+}
+
+.movie-search {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  height: 48px;
+  margin-bottom: 8px;
+  padding: 0 15px;
+  border: 1px solid #303030;
+  border-radius: 12px;
+  background: #202020;
+}
+
+.movie-search ion-icon {
+  color: #999;
+  font-size: 20px;
+}
+
+.movie-search input {
+  width: 100%;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  color: #fff;
+  font-size: 14px;
+}
+
+.movie-search input::placeholder {
+  color: #858585;
+}
+
+.movie-section {
+  margin-top: 26px;
+}
+
+.movie-section h2 {
+  margin: 0;
+  color: #fff;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.section-label {
+  margin: 0 0 12px;
+  color: #ef4444;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.featured-card {
+  overflow: hidden;
+  border: 1px solid #393939;
+  border-radius: 18px;
+  background: linear-gradient(145deg, #333, #1b1b1b 72%);
+}
+
+.featured-poster {
+  display: flex;
+  height: 170px;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(145deg, #3a3a3a, #171717);
+  color: #555;
+}
+
+.featured-poster ion-icon {
+  font-size: 48px;
+}
+
+.featured-poster img,
+.movie-poster img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.featured-info {
+  padding: 16px;
+}
+
+.category-list {
+  display: flex;
+  gap: 9px;
+  overflow-x: auto;
+  margin-top: 15px;
+  padding-bottom: 4px;
+}
+
+.category-item {
+  flex-shrink: 0;
+  padding: 10px 17px;
+  border: 1px solid #363636;
+  border-radius: 20px;
+  background: #202020;
+  color: #ccc;
+  font-size: 12px;
+}
+
+.category-item.active {
+  border-color: #ef4444;
+  background: #ef4444;
+  color: #fff;
+}
+
+.movie-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 15px;
+}
+
+.movie-card {
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid #292929;
+  border-radius: 12px;
+  background: #1d1d1d;
+}
+
+.movie-poster {
+  display: flex;
+  height: 155px;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(145deg, #303030, #171717);
+  color: #555;
+}
+
+.movie-poster ion-icon {
+  font-size: 38px;
+}
+
+.movie-card-info {
+  padding: 12px;
+}
+
+.poster-line {
+  width: 85%;
+  height: 8px;
+  margin-bottom: 9px;
+  border-radius: 5px;
+  background: #393939;
+}
+
+.poster-line.short {
+  width: 55%;
+  background: #303030;
+}
+
+/* Tinggi ruang bawah harus lebih besar dari Bottom Button Bar */
+.movie-bottom-space {
+  height: 90px;
+}
+
+@media (min-width: 600px) {
+  .movie-home {
+    max-width: 700px;
+    margin: 0 auto;
+  }
+
+  .movie-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}

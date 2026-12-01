@@ -1,0 +1,41 @@
+.bottom-bar {
+  position: fixed;
+  z-index: 100;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  display: flex;
+  justify-content: space-around;
+  /* Jarak aman untuk perangkat dengan poni/home indicator */
+  padding: 10px 8px calc(10px + env(safe-area-inset-bottom));
+  border-top: 1px solid #303030;
+  background: #181818;
+}
+
+.bottom-bar-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+  border: 0;
+  background: transparent;
+  color: #888;
+  font-size: 11px;
+  cursor: pointer;
+}
+
+.bottom-bar-item ion-icon {
+  font-size: 22px;
+}
+
+.bottom-bar-item.active {
+  color: #ef4444;
+}
+
+@media (min-width: 600px) {
+  .bottom-bar {
+    left: 50%;
+    width: min(100%, 700px);
+    transform: translateX(-50%);
+  }
+}

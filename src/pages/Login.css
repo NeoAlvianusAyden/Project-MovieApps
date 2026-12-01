@@ -1,0 +1,192 @@
+/* Halaman Login */
+.login-wrapper {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 30px 20px;
+  box-sizing: border-box;
+  background: linear-gradient(135deg, #000000, #1a1a1a, #260707);
+  font-family: Arial, Helvetica, sans-serif;
+  color: #ffffff;
+}
+
+/* Logo MovieList */
+.login-logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 30px;
+}
+
+.login-logo-icon {
+  width: 55px;
+  height: 55px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #dc2626;
+  border-radius: 16px;
+  font-size: 28px;
+  box-shadow: 0 5px 20px rgba(220, 38, 38, 0.3);
+}
+
+.login-logo h1 {
+  margin: 0;
+  font-size: 32px;
+  font-weight: 700;
+  letter-spacing: -1px;
+  color: #ffffff;
+}
+
+.login-logo h1 span {
+  color: #ef4444;
+}
+
+/* Kartu Login */
+.login-card {
+  width: 100%;
+  max-width: 400px;
+  padding: 32px;
+  box-sizing: border-box;
+  background-color: #141414;
+  border: 1px solid #3f1d1d;
+  border-radius: 20px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.5);
+}
+
+.login-card h2 {
+  margin: 0 0 8px;
+  font-size: 26px;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.login-subtitle {
+  margin: 0 0 28px;
+  color: #a3a3a3;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+/* Input Username dan Password */
+.login-input {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.login-input label {
+  color: #e5e5e5;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.login-input input {
+  width: 100%;
+  height: 48px;
+  padding: 0 14px;
+  box-sizing: border-box;
+  background-color: #080808;
+  border: 1px solid #404040;
+  border-radius: 10px;
+  outline: none;
+  color: #ffffff;
+  font-size: 14px;
+  transition:
+    border-color 0.2s,
+    box-shadow 0.2s;
+}
+
+.login-input input::placeholder {
+  color: #737373;
+}
+
+.login-input input:focus {
+  border-color: #dc2626;
+  box-shadow: 0 0 0 3px rgba(220, 38, 38, 0.15);
+}
+
+/* Pesan Error */
+.login-error {
+  margin: 0 0 16px;
+  color: #f87171;
+  font-size: 13px;
+}
+
+/* Tombol Login */
+.login-button {
+  width: 100%;
+  height: 48px;
+  margin-top: 4px;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #ef4444, #b91c1c);
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  transition:
+    background 0.2s,
+    transform 0.2s;
+}
+
+.login-button:hover {
+  background: linear-gradient(135deg, #dc2626, #991b1b);
+}
+
+.login-button:active {
+  transform: scale(0.98);
+}
+
+/* Link Sign Up */
+.login-help {
+  margin: 24px 0 0;
+  text-align: center;
+  color: #a3a3a3;
+  font-size: 13px;
+}
+
+.login-help span {
+  color: #ef4444;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.login-help span:hover {
+  color: #fca5a5;
+  text-decoration: underline;
+}
+
+/* Tampilan HP */
+@media (max-width: 480px) {
+  .login-wrapper {
+    padding: 24px 16px;
+  }
+
+  .login-logo {
+    margin-bottom: 24px;
+  }
+
+  .login-logo-icon {
+    width: 48px;
+    height: 48px;
+    font-size: 24px;
+  }
+
+  .login-logo h1 {
+    font-size: 28px;
+  }
+
+  .login-card {
+    padding: 24px 20px;
+  }
+
+  .login-card h2 {
+    font-size: 23px;
+  }
+}

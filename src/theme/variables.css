@@ -1,2 +1,23 @@
-/* For information on how to create your own theme, please refer to:
-http://ionicframework.com/docs/theming/ */
+/* Tema MovieList: dark mode dengan aksen merah.
+   Dokumentasi tema Ionic: http://ionicframework.com/docs/theming/ */
+
+:root {
+  /* Warna utama (merah) dipakai oleh komponen Ionic, misalnya IonButton */
+  --ion-color-primary: #ef4444;
+  --ion-color-primary-rgb: 239, 68, 68;
+  --ion-color-primary-contrast: #ffffff;
+  --ion-color-primary-contrast-rgb: 255, 255, 255;
+  --ion-color-primary-shade: #dc2626;
+  --ion-color-primary-tint: #f26060;
+
+  /* Latar hitam-abu gelap */
+  --ion-background-color: #0f0f0f;
+  --ion-background-color-rgb: 15, 15, 15;
+  --ion-text-color: #ffffff;
+  --ion-text-color-rgb: 255, 255, 255;
+
+  /* Top bar */
+  --ion-toolbar-background: #161616;
+  --ion-toolbar-color: #ffffff;
+  --ion-toolbar-border-color: #2a2a2a;
+}
